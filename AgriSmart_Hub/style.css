@@ -1,0 +1,164 @@
+.navbar {
+  margin-bottom: 1rem;
+}
+.nav-icon img {
+  width: 50px;
+  height: 50px;
+}
+.nav-icon {
+  margin-right: 10px;
+}
+
+/* home  */
+
+.banner {
+  background-image: url(images/banner.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  background-position: center;
+  background-color: rebeccapurple;
+  width: 100%;
+}
+.banner-button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.banner-button-container button {
+  padding: 10px 35px;
+  border-radius: 10px;
+  background: rgb(7, 84, 7);
+  border: 2px solid rgba(255, 255, 255, 0.868);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  opacity: 0.8;
+}
+.banner-button-container button:hover {
+  opacity: 0.7;
+  color: white;
+}
+.home-card {
+  background-color: #f1f8e9;
+  overflow: hidden;
+}
+.home-card .btn {
+  background-color: #81c784;
+  border: 1px solid #2e7d32;
+  color: black;
+}
+.home-card .btn:hover {
+  opacity: 0.85;
+  color: white;
+}
+.home-card:hover .card-img-top {
+  transform: scale(1.18);
+}
+
+.card-img-top {
+  transition: transform 0.3s ease;
+}
+
+/* about */
+
+.cards h2 {
+  color: rgb(43, 43, 43);
+  font-family: "Segoe UI";
+}
+.cards,
+.achieved-goals {
+  padding: 0px;
+}
+.cards .card,
+.achieved-goals .card {
+  border-radius: 0px;
+  border: none;
+}
+
+.goals {
+  margin-bottom: 20px;
+}
+.goals p {
+  text-align: center;
+}
+.goals .progress {
+  width: 50%;
+  margin: 0 auto;
+  height: 25px;
+  border-radius: 10px;
+}
+.progress {
+  background-color: white;
+}
+.progress .progress-bar {
+  background-color: rgb(125, 176, 126);
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+}
+.achieved-goals .card {
+  padding-bottom: 50px;
+}
+
+/* service */
+
+.service-card {
+  background-color: #f1f8e9;
+  overflow: hidden;
+}
+.service-card .btn {
+  background-color: #81c784;
+  border: 1px solid #2e7d32;
+  color: black;
+}
+.service-card .btn:hover {
+  opacity: 0.85;
+  color: white;
+}
+
+.service-card:hover .card-img-top {
+  transform: scale(1.1);
+}
+
+/* innovations */
+
+.carousel {
+  height: 90vh;
+}
+.carousel-item {
+  height: 90vh;
+  background-position: center;
+  background-repeat: none;
+  background-size: cover;
+}
+
+/* contact */
+
+.contactUs-card .btn {
+  background-color: #7c9a81;
+  border: 1px solid #2e607d;
+  color: black;
+}
+.contactUs-card .btn:hover {
+  opacity: 0.85;
+  color: white;
+}
+.contactDetail-card {
+  background-color: #f1f8e9;
+}
+
+.footer {
+  padding: 20px;
+}
+footer {
+  background-color: #74b177;
+  color: white;
+  text-align: center;
+  padding-top: 10px;
+}
+footer i {
+  margin-right: 10px;
+  color: white;
+}
